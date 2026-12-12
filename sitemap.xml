@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://dpandajp.github.io/</loc>
-  </url>
+  <url><loc>https://dpandajp.github.io/</loc></url>
+  <url><loc>https://dpandajp.github.io/fachadas-e-vitrines.html</loc></url>
+  <url><loc>https://dpandajp.github.io/embalagens-e-novos-produtos.html</loc></url>
+  <url><loc>https://dpandajp.github.io/pdv-e-prototipagem.html</loc></url>
+  <url><loc>https://dpandajp.github.io/cartoes-banners-e-flyers.html</loc></url>
+  <url><loc>https://dpandajp.github.io/convites-e-carimbos.html</loc></url>
+  <url><loc>https://dpandajp.github.io/visualizacao-3d.html</loc></url>
 </urlset>

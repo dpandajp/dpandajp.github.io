@@ -43,6 +43,27 @@
     });
   }
 
+  document.querySelectorAll("[data-lightbox] img").forEach((image) => {
+    image.closest("[data-lightbox]").addEventListener("click", () => {
+      const dialog = document.createElement("dialog");
+      dialog.className = "lightbox";
+      dialog.setAttribute("aria-label", image.alt || "Foto ampliada | Enlarged photo");
+      const enlarged = document.createElement("img");
+      enlarged.src = image.currentSrc || image.src;
+      enlarged.alt = image.alt || "";
+      const close = document.createElement("button");
+      close.type = "button";
+      close.textContent = "Fechar | Close";
+      close.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+      dialog.addEventListener("close", () => dialog.remove());
+      dialog.append(enlarged, close);
+      document.body.append(dialog);
+      dialog.showModal();
+      close.focus();
+    });
+  });
+
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
