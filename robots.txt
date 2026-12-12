@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dpandajp.github.io/sitemap.xml
